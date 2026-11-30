@@ -7,7 +7,7 @@
   "scripts": {
     "build": "vite build",
     "dev": "vite",
-    "test": "npm run build && node --test --no-warnings index.test.js",
+    "test": "npm run build && node --test --no-warnings index.test.js node-pin.test.js",
     "test:pw": "playwright test",
     "test:headed": "playwright test --headed",
     "test:ui": "playwright test --ui",
