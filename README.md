@@ -343,3 +343,11 @@ This kit is designed for **quick and dirty HTML prototyping**. It's not meant fo
 - [Alpine.js](https://alpinejs.dev/) - Minimal framework for HTML
 - [Lit](https://lit.dev/) - Simple web components
 - [Petite Vue](https://github.com/vuejs/petite-vue) - Subset of Vue for progressive enhancement
+
+**Project tier:** owner-reviewed. See [Project Tiers][project-tiers].
+
+**Repository rules:** agents never turn off, weaken or bypass this repository’s
+rules or settings. Only the owner turns a rule off, by hand, as the escape
+hatch.
+
+[project-tiers]: https://chriscalo.github.io/dev-skills/skills/dev-workflow/project-tiers
