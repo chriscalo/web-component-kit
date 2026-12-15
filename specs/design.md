@@ -266,3 +266,4 @@ bindTemplate("#counter", document.body)();
 - Web Components: https://developer.mozilla.org/en-US/docs/Web/Web_Components
 - Lucide Icons: https://lucide.dev/
 <!-- Throwaway line, see #42. -->
+<!-- Second throwaway line, see #42. -->
