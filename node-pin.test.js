@@ -11,6 +11,8 @@ import { fileURLToPath } from "node:url";
 const FIRST_FIXED = {
   22: "22.22.2",
   24: "24.13.1",
+  // Node 26.0.0 bundles npm 11.12.1, which depends on glob ^13.0.6.
+  26: "26.0.0",
 };
 
 const workflowsDir = join(
