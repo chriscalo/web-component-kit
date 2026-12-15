@@ -265,3 +265,4 @@ bindTemplate("#counter", document.body)();
 - Vue 3 Reactivity: https://vuejs.org/guide/essentials/reactivity-fundamentals.html
 - Web Components: https://developer.mozilla.org/en-US/docs/Web/Web_Components
 - Lucide Icons: https://lucide.dev/
+<!-- Throwaway line, see #42. -->
