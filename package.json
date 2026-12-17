@@ -37,7 +37,7 @@
     "@playwright/test": "^1.55.1",
     "http-server": "^14.1.1",
     "playwright": "^1.49.0",
-    "vite": "^7.3.7"
+    "vite": "^7.3.8"
   },
   "overrides": {
     "http-server": {
