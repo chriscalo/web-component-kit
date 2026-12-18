@@ -11,7 +11,7 @@ export default defineConfig({
       formats: ["es"],
       fileName: () => "index.js"
     },
-    rollupOptions: {
+    rolldownOptions: {
       // Bundle @vue/reactivity into the library
       external: [],
     }
